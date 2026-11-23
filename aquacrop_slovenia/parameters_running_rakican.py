@@ -44,7 +44,7 @@ rakican_maize_params = {
     "kc_decline": 0.300,
     # Rooting parameters
     "min_rooting_depth": 0.3,
-    "max_rooting_depth": 0.54,
+    "max_rooting_depth": 0.48,
     "root_expansion_shape": 13,
     "max_water_extraction_top": 0.045,
     "max_water_extraction_bottom": 0.011,
@@ -53,7 +53,7 @@ rakican_maize_params = {
     "canopy_cover_per_seedling": 6.50,
     "canopy_regrowth_size": 6.50,
     "plant_density": 85900,
-    "max_canopy_cover": 0.97,
+    "max_canopy_cover": 0.96,
     "canopy_growth_coefficient": 0.16312,
     "canopy_thinning_years": -9,
     "canopy_thinning_shape": -9,
@@ -68,20 +68,20 @@ rakican_maize_params = {
     "days_crop_determinancy": 1,
     "days_hi_start": 61,
     # Crop cycle parameters (Growing degree days)
-    "gdd_emergence": 7,
-    "gdd_max_rooting": 997,
-    "gdd_senescence": 910,
-    "gdd_maturity": 1192,
-    "gdd_flowering": 502,
-    "gdd_flowering_length": 101,
+    "gdd_emergence": 28,
+    "gdd_max_rooting": 1172,
+    "gdd_senescence": 956,
+    "gdd_maturity": 1199,
+    "gdd_flowering": 483,
+    "gdd_flowering_length": 148,
     "cgc_gdd": 0.012494,
     "cdc_gdd": 0.010000,
-    "gdd_hi_start": 426,
+    "gdd_hi_start": 408,
     # Biomass and yield parameters
     "water_productivity": 33.7,
     "water_productivity_yield_formation": 100,
     "co2_response_strength": 50,
-    "harvest_index": 0.628,
+    "harvest_index": 0.61,
     "water_stress_hi_increase": 0,
     "veg_growth_impact_hi": 7.0,
     "stomatal_closure_impact_hi": 3.0,
@@ -115,9 +115,9 @@ rakican_maize_params = {
 rakican_soil_layers = [
     SoilLayer(
         thickness=0.2,
-        sat=42.0,
-        fc=29.4,
-        wp=11.8,
+        sat=46.4,
+        fc=34.0,
+        wp=14.3,
         ksat=1370.0,
         penetrability=100,
         gravel=3,
@@ -127,8 +127,8 @@ rakican_soil_layers = [
     ),
     SoilLayer(
         thickness=0.1,
-        sat=44.7,
-        fc=29.1,
+        sat=44.3,
+        fc=28.9,
         wp=11.2,
         ksat=170.0,
         penetrability=100,
@@ -140,8 +140,8 @@ rakican_soil_layers = [
     SoilLayer(
         thickness=1.2,
         sat=47.0,
-        fc=26.1,
-        wp=13.8,
+        fc=26.9,
+        wp=14.0,
         ksat=1190.0,
         penetrability=100,
         gravel=0,
@@ -151,9 +151,9 @@ rakican_soil_layers = [
     ),
     SoilLayer(
         thickness=1.5,
-        sat=42.1,
-        fc=13.2,
-        wp=2.7,
+        sat=40.2,
+        fc=10.2,
+        wp=2.9,
         ksat=7500.0,
         penetrability=100,
         gravel=60,
@@ -165,7 +165,7 @@ rakican_soil_layers = [
 
 rakican_curve_number = 46
 
-rakican_readily_evaporable_water = 9
+rakican_readily_evaporable_water = 11
 
 rakican_groundwater = GroundWater(
     name="DeepGroundwater",
@@ -207,10 +207,10 @@ rakican_initial_cond = InitialConditions(
         "water_layer_ec": 0.00,
         "soil_water_content_type": 0,  # For specific layers
         "soil_data": [
-            {'thickness': 0.2, 'water_content': 29.4, 'ec': 0.00},
-            {'thickness': 0.1, 'water_content': 29.1, 'ec': 0.00},
-            {'thickness': 1.2, 'water_content': 26.1, 'ec': 0.00},
-            {'thickness': 1.5, 'water_content': 13.2, 'ec': 0.00},
+            {'thickness': 0.2, 'water_content': 34.0, 'ec': 0.00},
+            {'thickness': 0.1, 'water_content': 28.9, 'ec': 0.00},
+            {'thickness': 1.2, 'water_content': 26.9, 'ec': 0.00},
+            {'thickness': 1.5, 'water_content': 10.2, 'ec': 0.00},
         ]
     }
 )
